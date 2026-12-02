@@ -1,0 +1,74 @@
+<p align="center">
+  <img src="icon/cctoolify-icon-256.png" width="128" height="128" alt="CCToolify app icon">
+</p>
+
+<h1 align="center">CCToolify brand assets</h1>
+
+<p align="center">
+  The official app icon and screenshots of <a href="https://cctoolify.com">CCToolify</a>, a macOS disk cleaner for developers by ChiChi Studio.
+</p>
+
+<p align="center">
+  <img src="screenshots/01-smart-clean-overview.png" alt="CCToolify Smart Clean screen showing reclaimable space by category">
+</p>
+
+## About CCToolify
+
+CCToolify finds caches and build leftovers from Xcode, simulators, Android, package managers and Docker, and lets you choose what goes. It also shows which ports your dev tools are listening on and which apps are connecting out.
+
+- Deletes go to the Trash and can be undone
+- Listening Ports shows who can reach each server, with one-click stop
+- Connections shows outgoing traffic per app and can block it
+- macOS 15 or later, Apple silicon and Intel
+
+Website: [cctoolify.com](https://cctoolify.com)
+
+## App icon
+
+| File | Size |
+| --- | --- |
+| [`icon/cctoolify-icon-1024.png`](icon/cctoolify-icon-1024.png) | 1024 × 1024 |
+| [`icon/cctoolify-icon-512.png`](icon/cctoolify-icon-512.png) | 512 × 512 |
+| [`icon/cctoolify-icon-256.png`](icon/cctoolify-icon-256.png) | 256 × 256 |
+| [`icon/cctoolify-icon-128.png`](icon/cctoolify-icon-128.png) | 128 × 128 |
+
+All icons are PNGs with a transparent background.
+
+## Screenshots
+
+All screenshots are 2784 × 1664 PNGs (Retina, window with shadow).
+
+| Screenshot | Shows |
+| --- | --- |
+| [`01-smart-clean-overview.png`](screenshots/01-smart-clean-overview.png) | Smart Clean: disk usage by category and space freed after cleaning |
+| [`02-smart-clean-xcode-details.png`](screenshots/02-smart-clean-xcode-details.png) | iOS / Xcode items: simulators, DerivedData, device support files, archives |
+| [`03-simulators-review.png`](screenshots/03-simulators-review.png) | Simulator review, with simulators unused for 90+ days pre-selected |
+| [`04-listening-ports.png`](screenshots/04-listening-ports.png) | Listening Ports: open ports, who can connect, and how long each has run |
+| [`05-network-connections.png`](screenshots/05-network-connections.png) | Connections: outgoing traffic per app, with per-destination block rules |
+
+<details>
+<summary>Preview all screenshots</summary>
+
+![Smart Clean overview](screenshots/01-smart-clean-overview.png)
+![iOS / Xcode details](screenshots/02-smart-clean-xcode-details.png)
+![Simulators review](screenshots/03-simulators-review.png)
+![Listening Ports](screenshots/04-listening-ports.png)
+![Network Connections](screenshots/05-network-connections.png)
+
+</details>
+
+## Usage
+
+You may use these assets to write about, review, or link to CCToolify, for example in articles, videos, app directories and press coverage.
+
+Please:
+
+- Use the icon and screenshots as they are. Don't recolor, distort or edit them.
+- Don't use them in a way that suggests ChiChi Studio endorses or sponsors you or your product.
+- Don't use the CCToolify name or icon for another product.
+
+CCToolify and its icon are trademarks of ChiChi Studio. All rights reserved. See [LICENSE](LICENSE).
+
+## Contact
+
+Questions or need another format? Email [support@cctoolify.com](mailto:support@cctoolify.com).

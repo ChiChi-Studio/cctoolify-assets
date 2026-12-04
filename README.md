@@ -36,15 +36,16 @@ All icons are PNGs with a transparent background.
 
 ## Screenshots
 
-All screenshots are 2784 × 1664 PNGs (Retina, window with shadow).
+Window screenshots are 2392 × 1664 PNGs (Retina, window with shadow); the connection prompt is 852 × 528.
 
 | Screenshot | Shows |
 | --- | --- |
 | [`01-smart-clean-overview.png`](screenshots/01-smart-clean-overview.png) | Smart Clean: disk usage by category and space freed after cleaning |
-| [`02-smart-clean-xcode-details.png`](screenshots/02-smart-clean-xcode-details.png) | iOS / Xcode items: simulators, DerivedData, device support files, archives |
+| [`02-smart-clean-xcode-details.png`](screenshots/02-smart-clean-xcode-details.png) | iOS / Xcode items: simulators, device support files, archives |
 | [`03-simulators-review.png`](screenshots/03-simulators-review.png) | Simulator review, with simulators unused for 90+ days pre-selected |
 | [`04-listening-ports.png`](screenshots/04-listening-ports.png) | Listening Ports: open ports, who can connect, and how long each has run |
 | [`05-network-connections.png`](screenshots/05-network-connections.png) | Connections: outgoing traffic per app, with per-destination block rules |
+| [`06-new-connection-prompt.png`](screenshots/06-new-connection-prompt.png) | New connection prompt: allow or block an app's first connection to a domain |
 
 <details>
 <summary>Preview all screenshots</summary>
@@ -54,6 +55,7 @@ All screenshots are 2784 × 1664 PNGs (Retina, window with shadow).
 ![Simulators review](screenshots/03-simulators-review.png)
 ![Listening Ports](screenshots/04-listening-ports.png)
 ![Network Connections](screenshots/05-network-connections.png)
+![New connection prompt](screenshots/06-new-connection-prompt.png)
 
 </details>
 

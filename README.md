@@ -36,7 +36,7 @@ All icons are PNGs with a transparent background.
 
 ## Screenshots
 
-Window screenshots are 2392 × 1664 PNGs (Retina, window with shadow); the connection prompt is 852 × 528.
+Window screenshots are Retina PNGs with the window shadow: 01, 04, 05 and 07–09 are 2144 × 1744, 02 and 03 are 2392 × 1664, the install window is 1544 × 1130 and the connection prompt is 852 × 528.
 
 | Screenshot | Shows |
 | --- | --- |
@@ -46,6 +46,10 @@ Window screenshots are 2392 × 1664 PNGs (Retina, window with shadow); the conne
 | [`04-listening-ports.png`](screenshots/04-listening-ports.png) | Listening Ports: open ports, who can connect, and how long each has run |
 | [`05-network-connections.png`](screenshots/05-network-connections.png) | Connections: outgoing traffic per app, with per-destination block rules |
 | [`06-new-connection-prompt.png`](screenshots/06-new-connection-prompt.png) | New connection prompt: allow or block an app's first connection to a domain |
+| [`07-my-storage-treemap.png`](screenshots/07-my-storage-treemap.png) | My Storage: folder treemap colored by when files were last used |
+| [`08-my-storage-largest-files.png`](screenshots/08-my-storage-largest-files.png) | My Storage: largest files on the disk, filterable by type |
+| [`09-local-proxy.png`](screenshots/09-local-proxy.png) | Local Proxy: HTTP and HTTPS requests with the app that sent each one |
+| [`10-install-window.png`](screenshots/10-install-window.png) | Install window: drag CCToolify to Applications |
 
 <details>
 <summary>Preview all screenshots</summary>
@@ -56,6 +60,10 @@ Window screenshots are 2392 × 1664 PNGs (Retina, window with shadow); the conne
 ![Listening Ports](screenshots/04-listening-ports.png)
 ![Network Connections](screenshots/05-network-connections.png)
 ![New connection prompt](screenshots/06-new-connection-prompt.png)
+![My Storage treemap](screenshots/07-my-storage-treemap.png)
+![My Storage largest files](screenshots/08-my-storage-largest-files.png)
+![Local Proxy](screenshots/09-local-proxy.png)
+![Install window](screenshots/10-install-window.png)
 
 </details>
 

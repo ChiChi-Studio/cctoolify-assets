@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CCToolify banner</title>
+<!--
+  Parametric social header banner, styled after the DMG installer background.
+  Query params (set by render-social-banners.sh):
+    w, h        canvas size in CSS px
+    sx, sy, sw, sh  safe area (content stage) inside the canvas, in CSS px
+    align       left | center   (text alignment inside the stage)
+    compact     1 = hide the footer line (very short banners)
+-->
+<style>
+  :root {
+    --ink: #1D1D1B; --muted: #5F5F5C; --soft: #6B6B68; --brown: #8A6A3F;
+    --green: #0E7C66; --line: #EADCC8; --font: Inter, -apple-system, "SF Pro Display", system-ui, sans-serif;
+  }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { overflow: hidden; background: #FFF9F0; }
+  #canvas {
+    position: relative; overflow: hidden; font-family: var(--font); color: var(--ink);
+    background: linear-gradient(180deg, #FFF9F0 0%, #F7ECDD 100%);
+  }
+  /* dot grid + two glows, same recipe as background.svg */
+  #canvas::before {
+    content: ""; position: absolute; inset: 0; opacity: .55;
+    background-image: radial-gradient(circle at 1.5px 1.5px, #E3D3BC 1.1px, transparent 1.6px);
+    background-size: 18px 18px;
+  }
+  .glow { position: absolute; border-radius: 50%; pointer-events: none; }
+  #stage {
+    position: absolute; container-type: size;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .row { display: flex; align-items: center; gap: 7cqh; max-width: 100%; }
+  .icon-wrap { position: relative; flex: none; width: 62cqh; height: 62cqh; display: grid; place-items: center; }
+  .icon-wrap::before {
+    content: ""; position: absolute; inset: 0; border-radius: 50%; background: rgba(255,255,255,.55);
+  }
+  .icon-wrap img { position: relative; width: 74%; height: 74%; filter: drop-shadow(0 1.6cqh 2.4cqh rgba(176,98,20,.28)); }
+  .sparkle { position: absolute; fill: #E08A1E; }
+  .copy { display: flex; flex-direction: column; min-width: 0; }
+  .eyebrow { font-size: 5.2cqh; font-weight: 600; letter-spacing: .14em; color: var(--brown); text-transform: uppercase; }
+  h1 { font-size: 14.5cqh; font-weight: 700; letter-spacing: -.02em; line-height: 1.08; margin-top: 2cqh; white-space: nowrap; }
+  .sub { font-size: 6.6cqh; color: var(--muted); margin-top: 2.4cqh; white-space: nowrap; }
+  .pills { display: flex; gap: 2.6cqh; margin-top: 6cqh; flex-wrap: nowrap; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 2cqh; white-space: nowrap;
+    height: 11.5cqh; padding: 0 4.4cqh 0 3.4cqh; border-radius: 99px;
+    background: #fff; border: max(1px, .3cqh) solid var(--line);
+    font-size: 5.6cqh; font-weight: 600; color: #3A3A38;
+    box-shadow: 0 .6cqh 1.6cqh rgba(138,106,63,.08);
+  }
+  .pill svg { width: 6cqh; height: 6cqh; fill: none; stroke: var(--green); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .foot { display: flex; align-items: center; gap: 2.6cqh; margin-top: 5cqh; font-size: 5cqh; color: var(--soft); white-space: nowrap; }
+  .cta {
+    display: inline-flex; align-items: center; gap: 1.6cqh; height: 8.4cqh; padding: 0 3.6cqh 0 2.6cqh;
+    border-radius: 99px; color: #fff; font-weight: 600; background: linear-gradient(90deg, #14957A, #0E7C66);
+  }
+  .cta svg { width: 7cqh; height: 4cqh; fill: none; stroke: rgba(255,255,255,.85); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .center .row { flex-direction: column; gap: 3cqh; text-align: center; }
+  .center .copy { align-items: center; }
+  .compact .foot { display: none; }
+</style>
+</head>
+<body>
+<div id="canvas">
+  <div class="glow" id="glowA"></div>
+  <div class="glow" id="glowB"></div>
+  <div id="stage">
+    <div class="row">
+      <div class="icon-wrap">
+        <img src="../../icon/cctoolify-icon-1024.png" alt="CCToolify">
+        <svg class="sparkle" style="right:-4%;top:6%;width:11%" viewBox="0 0 16 16"><path d="M8 0l2.2 5.8L16 8l-5.8 2.2L8 16l-2.2-5.8L0 8l5.8-2.2z"/></svg>
+        <svg class="sparkle" style="left:2%;bottom:14%;width:7%;opacity:.7" viewBox="0 0 16 16"><path d="M8 0l2.2 5.8L16 8l-5.8 2.2L8 16l-2.2-5.8L0 8l5.8-2.2z"/></svg>
+      </div>
+      <div class="copy">
+        <div class="eyebrow">CCToolify for Mac</div>
+        <h1>Four dev tools. One Mac app.</h1>
+        <div class="sub">Clear dev caches, free busy ports, watch and record app traffic.</div>
+        <div class="pills">
+          <span class="pill"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M18 15l.8 2.2 2.2.8-2.2.8L18 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg>Smart Clean</span>
+          <span class="pill"><svg viewBox="0 0 24 24"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></svg>Ports</span>
+          <span class="pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Network</span>
+          <span class="pill"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 10h8l-2.5-2.5M16 14H8l2.5 2.5"/></svg>Local Proxy</span>
+        </div>
+        <div class="foot">
+          <span class="cta"><svg viewBox="0 0 28 16"><path d="M3 3l5 5-5 5M12 3l5 5-5 5M21 3l5 5-5 5"/></svg>cctoolify.com</span>
+          <span>Try every feature free for 7 days · No account or card needed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  // Lay out canvas, safe-area stage and glows from the query string.
+  const q = new URLSearchParams(location.search), n = k => Number(q.get(k));
+  const W = n('w'), H = n('h');
+  const S = { x: n('sx') || 0, y: n('sy') || 0, w: n('sw') || W, h: n('sh') || H };
+  Object.assign(document.getElementById('canvas').style, { width: W + 'px', height: H + 'px' });
+  Object.assign(document.getElementById('stage').style, { left: S.x + 'px', top: S.y + 'px', width: S.w + 'px', height: S.h + 'px' });
+  document.body.classList.toggle('center', q.get('align') === 'center');
+  document.body.classList.toggle('compact', q.get('compact') === '1');
+  const glow = (id, cx, cy, r, rgba) => Object.assign(document.getElementById(id).style, {
+    left: cx - r + 'px', top: cy - r + 'px', width: 2 * r + 'px', height: 2 * r + 'px',
+    background: `radial-gradient(circle, ${rgba} 0%, transparent 70%)`
+  });
+  // Shrink the stage content if it overflows (narrow aspect ratios).
+  const row = document.querySelector('.row'), stage = document.getElementById('stage');
+  document.fonts.ready.then(() => {
+    const k = Math.min(1, S.w * 0.96 / row.scrollWidth, S.h * 0.92 / row.scrollHeight);
+    row.style.transform = `scale(${k})`;
+    const icon = document.querySelector('.icon-wrap').getBoundingClientRect();
+    glow('glowA', icon.x + icon.width / 2, icon.y + icon.height / 2, Math.max(icon.width * 1.5, H * 0.7), 'rgba(243,162,59,.30)');
+    glow('glowB', S.x + S.w * 0.85, S.y + S.h * 0.5, Math.max(S.h, H * 0.6), 'rgba(14,124,102,.12)');
+  });
+</script>
+</body>
+</html>

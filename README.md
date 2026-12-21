@@ -59,6 +59,26 @@ Window screenshots are 2392 × 1664 PNGs (Retina, window with shadow); the conne
 
 </details>
 
+## Social banners
+
+Header and cover images in the installer's style. Text sits inside each platform's safe area, clear of profile photos and mobile crops.
+
+| File | Use |
+| --- | --- |
+| [`banners/x-twitter-header-1500x500.png`](banners/x-twitter-header-1500x500.png) | X (Twitter) header |
+| [`banners/bluesky-banner-1500x500.png`](banners/bluesky-banner-1500x500.png) | Bluesky banner |
+| [`banners/mastodon-header-1500x500.png`](banners/mastodon-header-1500x500.png) | Mastodon header |
+| [`banners/linkedin-profile-banner-1584x396.png`](banners/linkedin-profile-banner-1584x396.png) | LinkedIn profile background |
+| [`banners/linkedin-company-cover-2256x382.png`](banners/linkedin-company-cover-2256x382.png) | LinkedIn company page cover (2× of 1128 × 191) |
+| [`banners/facebook-cover-1640x624.png`](banners/facebook-cover-1640x624.png) | Facebook page cover (2× of 820 × 312) |
+| [`banners/youtube-channel-banner-2560x1440.png`](banners/youtube-channel-banner-2560x1440.png) | YouTube channel banner |
+| [`banners/reddit-banner-1920x384.png`](banners/reddit-banner-1920x384.png) | Reddit banner |
+| [`banners/discord-server-banner-1920x1080.png`](banners/discord-server-banner-1920x1080.png) | Discord server banner (2× of 960 × 540) |
+| [`banners/github-social-preview-1280x640.png`](banners/github-social-preview-1280x640.png) | GitHub repository social preview |
+| [`banners/og-image-1200x630.png`](banners/og-image-1200x630.png) | Website social card (Open Graph, cctoolify.com) |
+
+To change the copy or add a size, edit `banners/source/banner-template.html` or the size list in `banners/source/render-social-banners.sh`, then run the script (needs Google Chrome and ImageMagick).
+
 ## Usage
 
 You may use these assets to write about, review, or link to CCToolify, for example in articles, videos, app directories and press coverage.

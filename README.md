@@ -34,6 +34,17 @@ Website: [cctoolify.com](https://cctoolify.com)
 
 All icons are PNGs with a transparent background.
 
+## ChiChi Studio logo
+
+The "chichi." wordmark of ChiChi Studio, the maker of CCToolify. All files are 1024 × 1024 PNGs.
+
+| File | Background |
+| --- | --- |
+| [`icon/chichi-logo-1024-dark.png`](icon/chichi-logo-1024-dark.png) | Dark green, white wordmark |
+| [`icon/chichi-logo-1024-light.png`](icon/chichi-logo-1024-light.png) | Off-white, dark wordmark |
+| [`icon/chichi-logo-1024-lime.png`](icon/chichi-logo-1024-lime.png) | Lime, dark wordmark |
+| [`icon/chichi-logo-1024-transparent.png`](icon/chichi-logo-1024-transparent.png) | Transparent, dark wordmark |
+
 ## Screenshots
 
 Window screenshots are Retina PNGs with the window shadow: 01, 04, 05 and 07–09 are 2144 × 1744, 02 and 03 are 2392 × 1664, the install window is 1544 × 1130 and the connection prompt is 852 × 528.
@@ -97,7 +108,7 @@ Please:
 - Don't use them in a way that suggests ChiChi Studio endorses or sponsors you or your product.
 - Don't use the CCToolify name or icon for another product.
 
-CCToolify and its icon are trademarks of ChiChi Studio. All rights reserved. See [LICENSE](LICENSE).
+CCToolify, its icon and the ChiChi Studio logo are trademarks of ChiChi Studio. All rights reserved. See [LICENSE](LICENSE).
 
 ## Contact
 

@@ -16,9 +16,11 @@
 
 CCToolify finds caches and build leftovers from Xcode, simulators, Android, package managers and Docker, and lets you choose what goes. It also shows which ports your dev tools are listening on and which apps are connecting out.
 
-- Deletes go to the Trash and can be undone
+- Cleanups go to the Trash and can be undone
+- The Uninstaller moves an app, and the leftovers you tick, to the Trash
 - Listening Ports shows who can reach each server, with one-click stop
 - Connections shows outgoing traffic per app and can block it
+- Local Proxy shows and records the HTTP and HTTPS requests your apps make
 - macOS 15 or later, Apple silicon and Intel
 
 Website: [cctoolify.com](https://cctoolify.com)
